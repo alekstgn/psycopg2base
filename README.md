@@ -169,3 +169,5 @@ psycopg2base/
 
 Проект создан для работы с PostgreSQL через Python.
 
+
+
